@@ -1,0 +1,33 @@
+# Sekrety - nigdy w repo
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*token*.json
+config.local.*
+
+# Dane lokalne
+*.db
+*.sqlite
+*.sqlite3
+data/raw/
+
+# Środowiska i zależności
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Build i cache
+dist/
+build/
+.cache/
+.ipynb_checkpoints/
+
+# System i edytor
+.DS_Store
+.idea/
+.vscode/
